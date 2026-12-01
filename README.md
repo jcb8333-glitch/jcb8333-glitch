@@ -2,7 +2,7 @@
 ### I am a Computer & Information Technologies major and Computer Science minor at RIT.
 
 ## 🛠️ Technologies & Tools
-[![My Skills](https://skillicons.dev/icons?i=python,cpp,java,js,html,css,fastapi,react,django,postgres,mysql,vscode,git,docker)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=python,cpp,java,js,html,css,fastapi,react,django,postgres,mysql,vscode,git,docker,kubernetes)](https://skillicons.dev)
 
 ##  📊 Stats
 <p align="center">
