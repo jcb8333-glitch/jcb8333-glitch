@@ -24,7 +24,9 @@
   <a href="https://www.linkedin.com/in/jacob-bolton-05180a3aa/" target="_blank">
     <img src="https://img.shields.io/badge/Connect_on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/>
   </a>
-  <a href="mailto:jabolton939@gmail.com"><img src="https://img.shields.io/badge/Send_me-an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="mailto:jabolton939@gmail.com">
+    <img src="https://img.shields.io/badge/Send_me-an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send me an Email"/>
+  </a>
 </p>
 
 
